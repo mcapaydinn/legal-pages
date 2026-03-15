@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — MyRoutineAI</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      color: #1E1640;
+      background: linear-gradient(180deg, #F8F0FF 0%, #EDE4FF 50%, #DCE4FF 100%);
+      min-height: 100vh;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+    .lang-switch {
+      text-align: right; margin-bottom: 24px;
+    }
+    .lang-switch button {
+      background: #9B8BF4; color: #fff; border: none; padding: 8px 16px;
+      border-radius: 8px; cursor: pointer; font-size: 14px; margin-left: 8px;
+    }
+    .lang-switch button.active { background: #1E1640; }
+    h1 { font-size: 28px; margin-bottom: 8px; color: #1E1640; }
+    .subtitle { color: #666; font-size: 14px; margin-bottom: 32px; }
+    h2 { font-size: 20px; margin: 28px 0 12px; color: #1E1640; border-bottom: 2px solid #9B8BF4; padding-bottom: 4px; }
+    h3 { font-size: 16px; margin: 16px 0 8px; color: #333; }
+    p, li { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { text-align: left; padding: 8px 12px; border: 1px solid #ddd; font-size: 14px; }
+    th { background: #F8F5FF; }
+    .highlight { background: #F8F5FF; border-left: 4px solid #9B8BF4; padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+    a { color: #9B8BF4; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 13px; color: #888; }
+    [lang]:not(.active-lang) { display: none; }
+    .active-lang { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="switchLang('en')">English</button>
+      <button id="btn-tr" onclick="switchLang('tr')">Turkce</button>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="lang-en" lang="en" class="active-lang">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Last updated: March 15, 2026 | Effective: March 15, 2026</p>
+
+      <p>MyRoutineAI ("we", "our", "us") operates the MyRoutineAI mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and protect your personal data when you use our App.</p>
+
+      <div class="highlight">
+        <strong>Key Points:</strong> We do NOT store your photos. Photos are processed temporarily in memory for AI analysis and are never saved to our servers. We do NOT collect biometric data.
+      </div>
+
+      <h2>1. Data We Collect</h2>
+
+      <table>
+        <tr><th>Data Type</th><th>Purpose</th><th>Retention</th></tr>
+        <tr><td>Email address, name</td><td>Account creation and authentication</td><td>Until account deletion</td></tr>
+        <tr><td>Skin quiz responses</td><td>Personalize analysis and recommendations</td><td>Until account deletion</td></tr>
+        <tr><td>Analysis results (scores, concerns, recommendations)</td><td>Track skin health progress over time</td><td>90 days auto-cleanup; until account deletion</td></tr>
+        <tr><td>Subscription status</td><td>Manage premium access</td><td>Until account deletion</td></tr>
+        <tr><td>Crash reports</td><td>App stability and bug fixing</td><td>90 days (anonymized)</td></tr>
+      </table>
+
+      <h3>Data We Do NOT Collect</h3>
+      <ul>
+        <li><strong>Photos:</strong> Your facial photos are processed in memory (RAM) only during analysis. They are sent to our AI provider for processing but are never stored on our servers or any permanent storage. (Decision KARAR-029)</li>
+        <li><strong>Biometric data:</strong> We do not use facial recognition, face ID mapping, or any biometric identification technology.</li>
+        <li><strong>Location data:</strong> We do not collect GPS or location information. EXIF metadata (including GPS coordinates) is stripped from photos before processing.</li>
+        <li><strong>Device identifiers:</strong> We do not collect IDFA or advertising identifiers.</li>
+      </ul>
+
+      <h2>2. How We Use Your Data</h2>
+      <ul>
+        <li>Provide AI-powered skin analysis and personalized product recommendations</li>
+        <li>Track your skin health progress over time</li>
+        <li>Manage your subscription and account</li>
+        <li>Improve app performance and fix bugs</li>
+        <li>Send optional daily skincare reminders (opt-in only)</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <table>
+        <tr><th>Service</th><th>Purpose</th><th>Data Shared</th><th>Data Processing Agreement</th></tr>
+        <tr><td>OpenAI</td><td>AI skin analysis (GPT-4o-mini Vision)</td><td>Photo (temporary, in-transit only), skin quiz data</td><td>Signed (Zero Data Retention API policy)</td></tr>
+        <tr><td>Supabase</td><td>Authentication, database, server functions</td><td>Account data, analysis results</td><td>EU (Frankfurt) data center, GDPR compliant</td></tr>
+        <tr><td>RevenueCat</td><td>Subscription management</td><td>User ID, purchase receipts</td><td>GDPR compliant</td></tr>
+        <tr><td>Sentry</td><td>Crash reporting and error monitoring</td><td>Anonymized crash data (no PII)</td><td>GDPR compliant</td></tr>
+      </table>
+
+      <div class="highlight">
+        <strong>OpenAI Processing:</strong> Photos sent to OpenAI are processed under their Zero Data Retention (ZDR) API policy. OpenAI does not store, log, or use your photos for training. We have signed a Data Processing Agreement (DPA) with OpenAI.
+      </div>
+
+      <h2>4. Data Security</h2>
+      <ul>
+        <li>All data transmitted over HTTPS/TLS encryption</li>
+        <li>Authentication tokens stored in device secure storage (Keychain/Keystore)</li>
+        <li>Row-Level Security (RLS) ensures users can only access their own data</li>
+        <li>Server-side rate limiting prevents abuse</li>
+        <li>EXIF metadata (GPS, device info, timestamps) stripped before any cloud processing</li>
+      </ul>
+
+      <h2>5. Your Rights</h2>
+
+      <h3>GDPR (EU/EEA Users)</h3>
+      <p>Under the General Data Protection Regulation, you have the right to:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of your personal data</li>
+        <li><strong>Rectification:</strong> Correct inaccurate data</li>
+        <li><strong>Erasure:</strong> Delete your account and all associated data</li>
+        <li><strong>Portability:</strong> Receive your data in a structured format</li>
+        <li><strong>Object:</strong> Object to certain processing activities</li>
+        <li><strong>Restrict:</strong> Limit how we process your data</li>
+      </ul>
+      <p>Legal basis for processing: Consent (Article 6(1)(a)) for analysis; Legitimate interest (Article 6(1)(f)) for app functionality and crash reporting.</p>
+
+      <h3>KVKK (Turkish Users)</h3>
+      <p>Under the Turkish Personal Data Protection Law (KVKK), you have the right to:</p>
+      <ul>
+        <li>Learn whether your personal data is processed</li>
+        <li>Request information about data processing</li>
+        <li>Learn the purpose of data processing and whether it is used appropriately</li>
+        <li>Know third parties to whom personal data is transferred</li>
+        <li>Request correction of incomplete or inaccurate data</li>
+        <li>Request deletion or destruction of personal data</li>
+        <li>Object to automated decision-making</li>
+      </ul>
+
+      <h3>CCPA (California Users)</h3>
+      <p>Under the California Consumer Privacy Act, you have the right to:</p>
+      <ul>
+        <li><strong>Know:</strong> What personal information we collect and how we use it</li>
+        <li><strong>Delete:</strong> Request deletion of your personal information</li>
+        <li><strong>Opt-out:</strong> We do not sell your personal information</li>
+        <li><strong>Non-discrimination:</strong> We will not discriminate against you for exercising your rights</li>
+      </ul>
+
+      <h2>6. Data Retention & Deletion</h2>
+      <ul>
+        <li>Analysis results are automatically cleaned up after 90 days</li>
+        <li>Account data is retained as long as your account is active</li>
+        <li>You can delete your account and all data at any time from Profile > Delete Account</li>
+        <li>Upon account deletion, all personal data is permanently removed within 30 days</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Our App is not intended for children under the age of 13. We do not knowingly collect personal data from children under 13. If you believe we have collected data from a child, please contact us immediately.</p>
+
+      <h2>8. Medical Disclaimer</h2>
+      <div class="highlight">
+        MyRoutineAI provides <strong>cosmetic skin assessment only</strong>. It is NOT a medical device, does NOT provide medical diagnosis, and should NOT be used as a substitute for professional medical advice. Always consult a dermatologist for medical skin concerns.
+      </div>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through the App or via email. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or wish to exercise your data rights, please contact us:</p>
+      <ul>
+        <li><strong>Email:</strong> privacy@skinanalyzer.app</li>
+        <li><strong>App:</strong> Profile > Settings > Contact Support</li>
+      </ul>
+
+      <div class="footer">
+        <p>&copy; 2026 MyRoutineAI. All rights reserved.</p>
+      </div>
+    </div>
+
+    <!-- TURKISH -->
+    <div id="lang-tr" lang="tr">
+      <h1>Gizlilik Politikasi</h1>
+      <p class="subtitle">Son guncelleme: 15 Mart 2026 | Yururluk: 15 Mart 2026</p>
+
+      <p>MyRoutineAI ("biz", "bizim") MyRoutineAI mobil uygulamasini ("Uygulama") isletmektedir. Bu Gizlilik Politikasi, Uygulamamizi kullandiginizda kisisel verilerinizi nasil topladigimizi, kullandigimizi, paylastigimizi ve korudugumuzu aciklar.</p>
+
+      <div class="highlight">
+        <strong>Onemli Noktalar:</strong> Fotograflarinizi SAKLAMIYORUZ. Fotograflar yalnizca AI analizi sirasinda bellekte (RAM) gecici olarak islenir ve sunucularimiza asla kaydedilmez. Biyometrik veri TOPLAMIYORUZ.
+      </div>
+
+      <h2>1. Topladigimiz Veriler</h2>
+
+      <table>
+        <tr><th>Veri Turu</th><th>Amac</th><th>Saklama Suresi</th></tr>
+        <tr><td>E-posta adresi, isim</td><td>Hesap olusturma ve kimlik dogrulama</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Cilt anketi yanitlari</td><td>Analiz ve onerileri kisisellestirme</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Analiz sonuclari (skorlar, sorunlar, oneriler)</td><td>Cilt sagligi gelisimini takip etme</td><td>90 gun otomatik temizlik; hesap silinene kadar</td></tr>
+        <tr><td>Abonelik durumu</td><td>Premium erisimi yonetme</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Cokme raporlari</td><td>Uygulama kararliligi ve hata duzeltme</td><td>90 gun (anonimlestirilmis)</td></tr>
+      </table>
+
+      <h3>TOPLAMADIGIMIZ Veriler</h3>
+      <ul>
+        <li><strong>Fotograflar:</strong> Yuz fotograflariniz yalnizca analiz sirasinda bellekte (RAM) islenir. AI saglayicimiza islenmek uzere gonderilir ancak sunucularimiza veya kalici depolamaya asla kaydedilmez.</li>
+        <li><strong>Biyometrik veri:</strong> Yuz tanima, Face ID haritalama veya herhangi bir biyometrik tanimlama teknolojisi KULLANMIYORUZ.</li>
+        <li><strong>Konum verisi:</strong> GPS veya konum bilgisi toplamiyoruz. EXIF metadata (GPS koordinatlari dahil) islemeden once fotograflardan kaldiriliyor.</li>
+        <li><strong>Cihaz tanimlayicilari:</strong> IDFA veya reklam tanimlayicilari toplamiyoruz.</li>
+      </ul>
+
+      <h2>2. Verilerinizi Nasil Kullaniyoruz</h2>
+      <ul>
+        <li>AI destekli cilt analizi ve kisisellesitirilmis urun onerileri sunma</li>
+        <li>Cilt sagligi gelisiminizi zaman icerisinde takip etme</li>
+        <li>Aboneliginizi ve hesabinizi yonetme</li>
+        <li>Uygulama performansini iyilestirme ve hatalari duzeltme</li>
+        <li>Istege bagli gunluk cilt bakim hatirlatmalari gonderme (yalnizca onay ile)</li>
+      </ul>
+
+      <h2>3. Ucuncu Taraf Hizmetler</h2>
+      <table>
+        <tr><th>Hizmet</th><th>Amac</th><th>Paylasilan Veri</th><th>Veri Isleme Sozlesmesi</th></tr>
+        <tr><td>OpenAI</td><td>AI cilt analizi (GPT-4o-mini Vision)</td><td>Fotograf (gecici, yalnizca aktarim sirasinda), cilt anketi verileri</td><td>Imzalandi (Sifir Veri Saklama API politikasi)</td></tr>
+        <tr><td>Supabase</td><td>Kimlik dogrulama, veritabani, sunucu fonksiyonlari</td><td>Hesap verileri, analiz sonuclari</td><td>AB (Frankfurt) veri merkezi, GDPR uyumlu</td></tr>
+        <tr><td>RevenueCat</td><td>Abonelik yonetimi</td><td>Kullanici kimlik, satin alma fisleri</td><td>GDPR uyumlu</td></tr>
+        <tr><td>Sentry</td><td>Cokme raporlama ve hata izleme</td><td>Anonimlestirilmis cokme verileri (PII yok)</td><td>GDPR uyumlu</td></tr>
+      </table>
+
+      <div class="highlight">
+        <strong>OpenAI Isleme:</strong> OpenAI'a gonderilen fotograflar, Sifir Veri Saklama (ZDR) API politikasi kapsaminda islenir. OpenAI fotograflarinizi saklamaz, kayit tutmaz veya egitim icin kullanmaz. OpenAI ile Veri Isleme Sozlesmesi (DPA) imzalanmistir.
+      </div>
+
+      <h2>4. Veri Guvenligi</h2>
+      <ul>
+        <li>Tum veriler HTTPS/TLS sifreleme ile iletilir</li>
+        <li>Kimlik dogrulama tokenlari cihaz guvenli depolamada (Keychain/Keystore) saklanir</li>
+        <li>Satir Duzeyi Guvenlik (RLS) kullanicilarin yalnizca kendi verilerine erismesini saglar</li>
+        <li>Sunucu tarafli hiz sinirlamasi kotuye kullanimi onler</li>
+        <li>EXIF metadata (GPS, cihaz bilgisi, zaman damgalari) bulut islemeden once kaldirilir</li>
+      </ul>
+
+      <h2>5. Haklariniz</h2>
+
+      <h3>KVKK (Turkiye'deki Kullanicilar)</h3>
+      <p>6698 sayili Kisisel Verilerin Korunmasi Kanunu kapsaminda asagidaki haklara sahipsiniz:</p>
+      <ul>
+        <li>Kisisel verilerinizin islenip islenmedigini ogrenme</li>
+        <li>Kisisel verileriniz islenmisse buna iliskin bilgi talep etme</li>
+        <li>Kisisel verilerinizin islenme amacini ve bunlarin amacina uygun kullanilip kullanilmadigini ogrenme</li>
+        <li>Yurt icinde veya yurt disinda kisisel verilerinizin aktarildigi ucuncu kisileri bilme</li>
+        <li>Kisisel verilerinizin eksik veya yanlis islenmis olmasi halinde bunlarin duzeltilmesini isteme</li>
+        <li>Kisisel verilerinizin silinmesini veya yok edilmesini isteme</li>
+        <li>Otomatik sistemler araciligiyla analiz edilen verileriniz sebebiyle aleyhinize bir sonucun ortaya cikmasina itiraz etme</li>
+      </ul>
+
+      <h3>GDPR (AB/AEA Kullanicilari)</h3>
+      <p>Genel Veri Koruma Tuzugu kapsaminda asagidaki haklara sahipsiniz:</p>
+      <ul>
+        <li><strong>Erisim:</strong> Kisisel verilerinizin bir kopyasini talep etme</li>
+        <li><strong>Duzeltme:</strong> Hatali verileri duzeltme</li>
+        <li><strong>Silme:</strong> Hesabinizi ve tum iliskili verileri silme</li>
+        <li><strong>Tasinabilirlik:</strong> Verilerinizi yapilandirilmis formatta alma</li>
+        <li><strong>Itiraz:</strong> Belirli isleme faaliyetlerine itiraz etme</li>
+        <li><strong>Kisitlama:</strong> Verilerinizin nasil islendigini sinirlandirma</li>
+      </ul>
+
+      <h3>CCPA (Kaliforniya Kullanicilari)</h3>
+      <ul>
+        <li><strong>Bilgi edinme:</strong> Hangi kisisel bilgileri topladigimizi ve nasil kullandigimizi ogrenme</li>
+        <li><strong>Silme:</strong> Kisisel bilgilerinizin silinmesini talep etme</li>
+        <li><strong>Vazgecme:</strong> Kisisel bilgilerinizi SATMIYORUZ</li>
+        <li><strong>Ayrimcilik yapmama:</strong> Haklarinizi kullandiginiz icin size karsi ayrimcilik yapmayiz</li>
+      </ul>
+
+      <h2>6. Veri Saklama ve Silme</h2>
+      <ul>
+        <li>Analiz sonuclari 90 gun sonra otomatik olarak temizlenir</li>
+        <li>Hesap verileri hesabiniz aktif oldugu surece saklanir</li>
+        <li>Hesabinizi ve tum verilerinizi istediginiz zaman Profil > Hesabi Sil'den silebilirsiniz</li>
+        <li>Hesap silme isleminden sonra tum kisisel veriler 30 gun icinde kalici olarak kaldirilir</li>
+      </ul>
+
+      <h2>7. Cocuklarin Gizliligi</h2>
+      <p>Uygulamamiz 13 yasindan kucuk cocuklara yonelik degildir. 13 yasindan kucuk cocuklardan bilerek kisisel veri toplamiyoruz. Bir cocuktan veri topladigimizi dusunuyorsaniz, lutfen hemen bizimle iletisime gecin.</p>
+
+      <h2>8. Tibbi Sorumluluk Reddi</h2>
+      <div class="highlight">
+        MyRoutineAI yalnizca <strong>kozmetik cilt degerlendirmesi</strong> saglar. Tibbi bir cihaz DEGILDIR, tibbi teshis SAGLAMAZ ve profesyonel tibbi tavsiyenin yerine KULLANILAMAZ. Tibbi cilt sorunlari icin her zaman bir dermatolog ile gorusun.
+      </div>
+
+      <h2>9. Bu Politikadaki Degisiklikler</h2>
+      <p>Bu Gizlilik Politikasini zaman zaman guncelleyebiliriz. Onemli degisiklikleri Uygulama uzerinden veya e-posta ile bildiririz. Degisikliklerden sonra Uygulamayi kullanmaya devam etmeniz, guncellenmis politikayi kabul ettiginiz anlamina gelir.</p>
+
+      <h2>10. Iletisim</h2>
+      <p>Bu Gizlilik Politikasi hakkinda sorulariniz varsa veya veri haklarinizi kullanmak istiyorsaniz, lutfen bizimle iletisime gecin:</p>
+      <ul>
+        <li><strong>E-posta:</strong> privacy@skinanalyzer.app</li>
+        <li><strong>Uygulama:</strong> Profil > Ayarlar > Destek Ile Iletisime Gec</li>
+      </ul>
+
+      <div class="footer">
+        <p>&copy; 2026 MyRoutineAI. Tum haklari saklidir.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      document.getElementById('lang-en').classList.toggle('active-lang', lang === 'en');
+      document.getElementById('lang-tr').classList.toggle('active-lang', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
